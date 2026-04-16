@@ -66,6 +66,8 @@ Cette couche affiche une thématique en fonction du type de projet. C'est-à-dir
 
 La couche **Demandes d'intervention** contient des objets dont la symbologie représente les demandes d'intervention sur le territoire.
 
+Vous trouverez les détails des fonctions associées aux couches dans le [Guide d’utilisation de JMap NG](https://docs-jmapserver-lima.k2geospatial.com/f/applications/guide-dutilisation-de-jmap-ng).
+
 #### Cartes de base
 
 Le carton **CARTE DE BASE** vous propose des couches dénommées cartes de base car elles offrent un contexte pour présenter les données des couches. Les cartes de base proviennent de serveurs cartographiques web tels que [Mapbox](https://www.mapbox.com/maps/) et [OpenStreetMap](https://www.openstreetmap.org/). Vous pouvez afficher une carte de base à la fois :
