@@ -8,10 +8,10 @@ Les possibilités de coordination du nouveau projet avec des projets en cours ou
 
 Pour créer un nouveau projet :
 
-1. Cliquez sur **Info-RTU** sur la barre latérale puis sur l'icône **Projet** pour ouvrir la section correspondante.
+1. Cliquez sur ![Info-RTU](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FAVjhoJLxTp5jsvKRWRKZ%2Finfortu.png?alt=media) **Info-RTU** sur la barre latérale puis sur ![Projet icône](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FC5kPh5h06YqiPINOVlqa%2Fprojet-gris.png?alt=media) **Projet** pour ouvrir la section correspondante.
 
-   ![Info-RTU](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FAVjhoJLxTp5jsvKRWRKZ%2Finfortu.png?alt=media)
-   ![Projet icône](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FC5kPh5h06YqiPINOVlqa%2Fprojet-gris.png?alt=media)
+   
+   
 
 2. Cliquez sur l'icône plus ![Plus](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2F4HNhkFsLCGWiT23yhzEz%2Fplus.png?alt=media) pour **Créer un nouveau projet**.
 
