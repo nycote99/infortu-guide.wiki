@@ -6,6 +6,8 @@ Les possibilités de coordination du nouveau projet avec des projets en cours ou
 
 ## Positionner le projet
 
+Pour créer un nouveau projet :
+
 1. Cliquez sur **Info-RTU** sur la barre latérale puis sur l'icône **Projet** pour ouvrir la section correspondante.
 
    ![Info-RTU](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FAVjhoJLxTp5jsvKRWRKZ%2Finfortu.png?alt=media)
@@ -13,100 +15,145 @@ Les possibilités de coordination du nouveau projet avec des projets en cours ou
 
 2. Cliquez sur l'icône plus ![Plus](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2F4HNhkFsLCGWiT23yhzEz%2Fplus.png?alt=media) pour **Créer un nouveau projet**.
 
-3. Positionnez le projet en cliquant sur la carte. Les coordonnées géographiques et un marqueur s'affichent.
+3. Cliquez sur un point de la carte pour positionner votre projet. À ce point s'affichera le logotype de votre entreprise. Les coordonnées géographiques du point exprimées en Latitude et Longitude s'affichent dans le panneau. Un marqueur s'affiche à l'emplacement choisi sur la carte.
 
-4. Sélectionnez les contacts dans la liste déroulante (plusieurs possibles).
+4. Sélectionnez les contacts pour votre projet dans la liste déroulante. Vous pouvez ajouter plusieurs contacts au besoin.
 
    ![Sélection contacts](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FWJ1UHU9NmoIVV9CBL7qX%2Fclip072.png?alt=media)
 
-5. Assignez un rôle à chaque contact. **Le Planificateur est obligatoire.** Les autres rôles disponibles sont Gestionnaire responsable et Chargé de projet.
+5. Assignez un rôle à chaque contact. **Le projet doit obligatoirement avoir un Planificateur.** Les autres rôles disponibles sont **Gestionnaire responsable** et **Chargé de projet**.
 
 6. Cliquez **SUIVANT**.
 
-7. Sélectionnez le **Type d'endroit** dans la liste déroulante. Le type par défaut est **Intervalle**.
+7. Sélectionnez le **Type d'endroit** dans la liste déroulante. Les options disponibles dans la liste varient en fonction du **Planificateur** sélectionné dans l'étape précédente.
+
+   L'emprise spatiale d'un projet est définie par un ensemble de plusieurs types d'endroit. Le type d'endroit par défaut est **Intervalle**.
+
+   Chaque type d'endroit ajouté s'affiche dans le panneau du projet et sur la carte, coloré en vert. Vous pouvez effacer chaque endroit en cliquant sur l'icône de suppression.
 
    ![Types d'endroit](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FRxcQ5QbUxYbpyAUJD0BX%2Fclip073.png?alt=media)
 
-8. Une fois les types d'endroit définis, cliquez sur **SUIVANT**. Le panneau de saisie des informations descriptives s'affiche.
+8. Une fois définis les types d'endroit du projet, cliquez sur **SUIVANT**. Le panneau pour saisir les informations descriptives du projet s'affiche.
 
    ![Saisie informations](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FLsYfypm4u0MDdYJvUeId%2Fclip092.png?alt=media)
 
 9. Saisissez les informations du projet.
 
-10. Cliquez sur **SAUVEGARDER** pour créer le projet.
+10. Cliquez sur **SAUVEGARDER** pour créer le projet. Le projet s'affiche dans le panneau **Projets** et sur la carte.
+
+Si le projet se positionne à des endroits déjà concernés par d'autres projets dont le statut est **Actif**, **En préparation** ou **À actualiser** et dont la date de fin des travaux est postérieure à la date de la création du projet, une **opportunité de coordination** est identifiée et un message s'affiche dans le panneau **Projets**.
+
+La fiche descriptive du projet, dans la section **Possibilités de coordination**, affiche des hyperliens vers ces autres projets avec lesquels il y a une correspondance spatiale.
 
 ---
 
 ## Types d'endroit
 
-L'emprise du projet peut être constituée par plusieurs types.
+L'emprise du projet peut être constituée par un ensemble de types d'endroit tels qu'un intervalle, une localisation approximative, une adresse, une intersection, un polygone ou des tronçons divers.
 
 ### INTERVALLE
 
-Un ensemble de tronçons d'une même rue.
+Un intervalle est un ensemble de tronçons d'une même rue. Pour ajouter un intervalle :
 
-1. Sélectionnez le tronçon de départ (devient jaune). Les informations **Sur**, **Entre**, **Et** s'affichent.
-2. Ajoutez d'autres tronçons. Tous doivent correspondre à la même rue.
-3. Optionnel : ajoutez un texte de précisions.
-4. Cliquez **AJOUTER**. L'intervalle devient vert sur la carte.
+1. Sélectionnez en cliquant dessus le tronçon de départ de l'intervalle. Les informations du tronçon **Sur**, **Entre**, **Et** s'affichent. Le tronçon sélectionné devient jaune.
+2. Ajoutez d'autres tronçons à l'intervalle. Tous les tronçons sélectionnés doivent correspondre à la même rue, sinon un message d'avertissement est affiché. Les tronçons sélectionnés deviennent jaune. Les informations **Sur**, **Entre** et **Et** de l'intervalle sont mises à jour à chaque ajout d'un tronçon.
+3. Ajoutez au besoin un texte de précisions pour l'intervalle.
+4. Cliquez sur **EFFACER LA SÉLECTION** si vous souhaitez effacer l'intervalle avant de l'ajouter comme type d'endroit du projet.
+5. Cliquez sur **AJOUTER**. L'intervalle s'affiche dans le panneau et sur la carte il devient vert.
 
 ### LOCALISATION APPROXIMATIVE
 
-1. Sélectionnez **Localisation approximative** dans la liste.
-2. Saisissez le texte décrivant l'endroit.
-3. Cliquez **AJOUTER**. S'affiche comme point bleu sur la carte.
+Vous pouvez définir une localisation approximative au moyen d'un texte descriptif :
+
+1. Sélectionnez **Localisation approximative** dans la liste déroulante si vous souhaitez ajouter ce type d'endroit.
+2. Saisissez le texte décrivant la localisation approximative de l'endroit.
+3. Cliquez sur **AJOUTER**. La localisation s'affiche comme **Texte** dans le panneau du projet et comme un point bleu dans la carte.
 
 ### ADRESSE
 
-1. Sélectionnez **Adresse** dans la liste.
-2. Saisissez l'adresse (**Numéro civique** et **Nom de la rue** obligatoires).
-3. Cliquez **RECHERCHE** pour consulter la base de données.
-4. Sélectionnez l'adresse appropriée.
-5. Cliquez **AJOUTER**. Le tronçon concerné s'affiche en vert.
+Pour ajouter une adresse comme type d'endroit :
+
+1. Sélectionnez **Adresse** dans la liste déroulante.
+2. Saisissez l'adresse. **Numéro civique** et **Nom de la rue** sont des champs obligatoires. **Article** (avenue, route, montée, etc.) et **Direction** (nord, ouest, etc.) sont des champs optionnels.
+3. Cliquez sur **RECHERCHE** pour rechercher les adresses existantes dans la base de données.
+4. Sélectionnez l'adresse pertinente dans la liste déroulante **Adresse**.
+5. Ajoutez au besoin un texte de précisions.
+6. Cliquez sur **AJOUTER**. L'adresse s'affiche dans le panneau du projet et le tronçon de rue concerné par l'adresse s'affiche sur la carte coloré en vert.
 
 ### INTERSECTION
 
-1. Sélectionnez **Intersection** dans la liste.
-2. Cliquez sur l'intersection de deux rues.
-3. Optionnel : ajoutez un texte de précisions.
-4. Cliquez **AJOUTER**. S'affiche comme point vert.
+Pour ajouter une intersection :
+
+1. Sélectionnez **Intersection** dans la liste déroulante.
+2. Cliquez sur l'intersection de deux rues dans la carte. L'intersection s'affiche avec une **x** dans la carte et avec le nom des rues dans le panneau.
+3. Ajoutez au besoin un texte de précisions.
+4. Cliquez sur **AJOUTER**. L'intersection s'affiche dans le panneau du projet et sur la carte en forme d'un point vert.
 
 ### POLYGONE
 
-Ensemble de tronçons contigus fermés (le dernier touche le premier).
+Un polygone est un ensemble de tronçons de rue contigus qui se ferment, c'est-à-dire que le dernier tronçon est contigu au premier tronçon. Pour définir un polygone :
 
-1. Sélectionnez **Polygone** dans la liste.
-2. Sélectionnez le premier tronçon (devient jaune).
-3. Sélectionnez les tronçons suivants (chacun doit toucher le précédent).
-4. Sélectionnez le dernier tronçon (doit toucher le précédent ET le premier pour fermer).
-5. Cliquez **AJOUTER**. Le polygone devient vert.
+1. Sélectionnez **Polygone** dans la liste déroulante.
+2. Sélectionnez le premier tronçon de rue du polygone. Le tronçon sélectionné devient jaune.
+3. Sélectionnez le tronçon suivant. Il doit toucher le segment de rue déjà sélectionné.
+4. Sélectionnez les tronçons suivants, lesquels doivent toucher le précédent.
+5. Sélectionnez le dernier tronçon. Celui-ci doit toucher le tronçon précédent et aussi le premier tronçon sélectionné pour fermer le polygone.
+6. Ajoutez au besoin un texte de précisions.
+7. Cliquez sur **AJOUTER**. Les noms des rues des tronçons qui composent le polygone s'affichent dans le panneau du projet. Le polygone est coloré en vert sur la carte.
 
 ### TRONÇONS DIVERS
 
-Collection de tronçons appartenant à des rues différentes.
+Ce type d'endroit est une collection de tronçons de rue appartenant à des rues différentes. Pour définir ce type d'endroit :
 
-1. Sélectionnez **Tronçons divers** dans la liste.
-2. Sélectionnez les tronçons.
-3. Ajoutez un texte de précisions (**obligatoire**).
-4. Cliquez **AJOUTER**. Les tronçons deviennent verts sur la carte.
+1. Sélectionnez **Tronçons divers** dans la liste déroulante.
+2. Sélectionnez les tronçons qui composent l'endroit.
+3. Ajoutez un texte de précisions (**ce texte est obligatoire**).
+4. Cliquez sur **AJOUTER** pour ajouter les tronçons comme type d'endroit. Dans la carte les tronçons deviennent verts.
 
 ---
 
 ## Définir les caractéristiques du projet
 
-Le panneau contient des attributs obligatoires (marqués d'un \*) et facultatifs.
+Le panneau pour saisir les informations descriptives du projet contient des attributs obligatoires indiqués par un \* et des attributs facultatifs.
 
 ![Caractéristiques projet](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FQBsjHtNhIT4M2toxNkSl%2Fclip093.png?alt=media)
 
-| Champ | Description |
-|-------|-------------|
-| **Nom du projet** | Notez la rue et ses limites ou l'intersection. |
-| **Description** | Indiquez la nature des travaux. |
-| **Numéro de référence** | Doit être unique pour chaque projet. |
-| **Type** | Sélectionnez le type le plus approprié. |
-| **État du projet** | Sélectionnez l'état dans le menu. |
-| **Probabilité de réalisation** | Indiquez le pourcentage de probabilité. |
-| **Situation conflictuelle** | Inscrivez les conflits détectés, sinon laissez vide. |
-| **Phase** | Sélectionnez la phase actuelle du projet. |
-| **Durée prévue** | Saisissez la durée estimée. |
-| **Date de début / fin des travaux** | Sélectionnez les dates via le calendrier. |
+**Nom du projet**
+
+Notez la rue où le projet se situe et ses limites (rue de … à …) ou notez l'intersection.
+
+**Description**
+
+Indiquez la nature des travaux.
+
+**Numéro de référence**
+
+Ce numéro doit être unique pour chaque projet, utilisez une séquence pour l'ensemble de vos projets.
+
+**Type**
+
+Sélectionnez dans le menu déroulant le type le plus approprié au meilleur de vos connaissances.
+
+**État du projet**
+
+Sélectionnez dans le menu déroulant l'état du projet.
+
+**Probabilité de réalisation**
+
+Indiquez en pourcentage la probabilité de réalisation du projet.
+
+**Situation conflictuelle**
+
+Si le projet est en conflit avec un autre, inscrivez le conflit, ensuite avertissez les partenaires pour arrimer ces projets, si ce n'est pas le cas, laissez le champ vide.
+
+**Phase**
+
+Sélectionnez dans le menu déroulant la phase actuelle du projet.
+
+**Durée prévue**
+
+Saisissez la durée prévue du projet.
+
+**Date de début** et **Date de fin des travaux**
+
+Sélectionnez les dates dans le calendrier.
