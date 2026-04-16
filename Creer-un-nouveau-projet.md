@@ -2,26 +2,23 @@
 
 L'inscription ou création d'un projet consiste à le localiser précisément sur la carte, spécifier les responsables, définir l'empreinte spatiale du projet et saisir les informations descriptives.
 
-Les possibilités de coordination du nouveau projet avec des projets en cours ou prévus sont détectées automatiquement.
+Les possibilités de coordination du nouveau projet avec des projets en cours ou prévus à futur sont détectées automatiquement.
 
 ## Positionner le projet
 
 Pour créer un nouveau projet :
 
-1. Cliquez sur ![Info-RTU](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FAVjhoJLxTp5jsvKRWRKZ%2Finfortu.png?alt=media) **Info-RTU** sur la barre latérale puis sur ![Projet icône](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FC5kPh5h06YqiPINOVlqa%2Fprojet-gris.png?alt=media) **Projet** pour ouvrir la section correspondante.
+1. Cliquez sur ![infortu](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FAVjhoJLxTp5jsvKRWRKZ%2Finfortu.png?alt=media&token=2c633700-0f8f-4efa-93bb-d938d18784a7) **Info-RTU** sur la barre latérale puis sur ![projet-gris](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FC5kPh5h06YqiPINOVlqa%2Fprojet-gris.png?alt=media&token=62242da1-10a9-4bac-b5eb-276b9e8215a5) pour ouvrir la section **Projet**.
 
-   
-   
-
-2. Cliquez sur l'icône plus ![Plus](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2F4HNhkFsLCGWiT23yhzEz%2Fplus.png?alt=media) pour **Créer un nouveau projet**.
+2. Cliquez sur ![plus](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2F4HNhkFsLCGWiT23yhzEz%2Fplus.png?alt=media&token=e4ee0973-6c80-4579-9212-b75cab54c9b5) **Créer un nouveau projet** pour ouvrir l'interface de création du projet.
 
 3. Cliquez sur un point de la carte pour positionner votre projet. À ce point s'affichera le logotype de votre entreprise. Les coordonnées géographiques du point exprimées en Latitude et Longitude s'affichent dans le panneau. Un marqueur s'affiche à l'emplacement choisi sur la carte.
 
 4. Sélectionnez les contacts pour votre projet dans la liste déroulante. Vous pouvez ajouter plusieurs contacts au besoin.
 
-   ![Sélection contacts](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FWJ1UHU9NmoIVV9CBL7qX%2Fclip072.png?alt=media)
+   ![](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FWJ1UHU9NmoIVV9CBL7qX%2Fclip072.png?alt=media&token=af18278b-bbc6-40ed-9fc5-a9fb2168890c)
 
-5. Assignez un rôle à chaque contact. **Le projet doit obligatoirement avoir un Planificateur.** Les autres rôles disponibles sont **Gestionnaire responsable** et **Chargé de projet**.
+5. Assignez un rôle à chaque contact. **Le projet doit obligatoirement avoir un Planificateur**. Les autres rôles disponibles sont **Gestionnaire responsable** et **Chargé de projet**.
 
 6. Cliquez **SUIVANT**.
 
@@ -29,13 +26,15 @@ Pour créer un nouveau projet :
 
    L'emprise spatiale d'un projet est définie par un ensemble de plusieurs types d'endroit. Le type d'endroit par défaut est **Intervalle**.
 
-   Chaque type d'endroit ajouté s'affiche dans le panneau du projet et sur la carte, coloré en vert. Vous pouvez effacer chaque endroit en cliquant sur l'icône de suppression.
+   La section [Types d'endroit](#types-dendroit) détaille les différentes possibilités offertes par Info-RTU.
 
-   ![Types d'endroit](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FRxcQ5QbUxYbpyAUJD0BX%2Fclip073.png?alt=media)
+   Chaque type d'endroit ajouté s'affiche dans le panneau du projet et sur la carte, coloré en vert. Vous pouvez effacer chaque endroit en cliquant sur ![delete](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FckGYPw4nP7Z0AVSRZy5h%2Fdelete.png?alt=media&token=6fe6d103-3c72-4d51-96ad-c40259d176e1).
 
-8. Une fois définis les types d'endroit du projet, cliquez sur **SUIVANT**. Le panneau pour saisir les informations descriptives du projet s'affiche.
+   ![](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FRxcQ5QbUxYbpyAUJD0BX%2Fclip073.png?alt=media&token=063f908e-9d92-4a3d-a9e7-35f14b3e74f1)
 
-   ![Saisie informations](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FLsYfypm4u0MDdYJvUeId%2Fclip092.png?alt=media)
+8. Une fois définis les types d'endroit du projet, cliquez sur **SUIVANT**. Le panneau pour saisir les informations descriptives du projet s'affiche. La section [Définir les caractéristiques du projet](#définir-les-caractéristiques-du-projet) détaille chaque attribut à compléter.
+
+   ![](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FLsYfypm4u0MDdYJvUeId%2Fclip092.png?alt=media&token=a4905523-b4c8-4adf-b11a-6bb93c48ca29)
 
 9. Saisissez les informations du projet.
 
@@ -45,13 +44,11 @@ Si le projet se positionne à des endroits déjà concernés par d'autres projet
 
 La fiche descriptive du projet, dans la section **Possibilités de coordination**, affiche des hyperliens vers ces autres projets avec lesquels il y a une correspondance spatiale.
 
----
-
 ## Types d'endroit
 
 L'emprise du projet peut être constituée par un ensemble de types d'endroit tels qu'un intervalle, une localisation approximative, une adresse, une intersection, un polygone ou des tronçons divers.
 
-### INTERVALLE
+**INTERVALLE**
 
 Un intervalle est un ensemble de tronçons d'une même rue. Pour ajouter un intervalle :
 
@@ -61,7 +58,11 @@ Un intervalle est un ensemble de tronçons d'une même rue. Pour ajouter un inte
 4. Cliquez sur **EFFACER LA SÉLECTION** si vous souhaitez effacer l'intervalle avant de l'ajouter comme type d'endroit du projet.
 5. Cliquez sur **AJOUTER**. L'intervalle s'affiche dans le panneau et sur la carte il devient vert.
 
-### LOCALISATION APPROXIMATIVE
+   OU
+
+   Cliquez sur **EFFACER LA SÉLECTION** pour effacer les tronçons sélectionnés avant de les ajouter comme type d'endroit.
+
+**LOCALISATION APPROXIMATIVE**
 
 Vous pouvez définir une localisation approximative au moyen d'un texte descriptif :
 
@@ -69,7 +70,7 @@ Vous pouvez définir une localisation approximative au moyen d'un texte descript
 2. Saisissez le texte décrivant la localisation approximative de l'endroit.
 3. Cliquez sur **AJOUTER**. La localisation s'affiche comme **Texte** dans le panneau du projet et comme un point bleu dans la carte.
 
-### ADRESSE
+**ADRESSE**
 
 Pour ajouter une adresse comme type d'endroit :
 
@@ -80,7 +81,7 @@ Pour ajouter une adresse comme type d'endroit :
 5. Ajoutez au besoin un texte de précisions.
 6. Cliquez sur **AJOUTER**. L'adresse s'affiche dans le panneau du projet et le tronçon de rue concerné par l'adresse s'affiche sur la carte coloré en vert.
 
-### INTERSECTION
+**INTERSECTION**
 
 Pour ajouter une intersection :
 
@@ -89,34 +90,40 @@ Pour ajouter une intersection :
 3. Ajoutez au besoin un texte de précisions.
 4. Cliquez sur **AJOUTER**. L'intersection s'affiche dans le panneau du projet et sur la carte en forme d'un point vert.
 
-### POLYGONE
+**POLYGONE**
 
-Un polygone est un ensemble de tronçons de rue contigus qui se ferment, c'est-à-dire que le dernier tronçon est contigu au premier tronçon. Pour définir un polygone :
+Un polygone est un ensemble de tronçons de rue contigus qui se ferment, c'est à dire que le dernier tronçon est contigu au premier tronçon. Pour définir un polygone :
 
 1. Sélectionnez **Polygone** dans la liste déroulante.
 2. Sélectionnez le premier tronçon de rue du polygone. Le tronçon sélectionné devient jaune.
-3. Sélectionnez le tronçon suivant. Il doit toucher le segment de rue déjà sélectionné.
+3. Sélectionnez le tronçons suivant. Il doit toucher le segment de rue déjà sélectionné.
 4. Sélectionnez les tronçons suivants, lesquels doivent toucher le précédent.
 5. Sélectionnez le dernier tronçon. Celui-ci doit toucher le tronçon précédent et aussi le premier tronçon sélectionné pour fermer le polygone.
 6. Ajoutez au besoin un texte de précisions.
 7. Cliquez sur **AJOUTER**. Les noms des rues des tronçons qui composent le polygone s'affichent dans le panneau du projet. Le polygone est coloré en vert sur la carte.
 
-### TRONÇONS DIVERS
+   OU
+
+   Cliquez sur **EFFACER LA SÉLECTION** pour effacer la sélection de tronçons avant de les ajouter comme type d'endroit.
+
+**TRONÇONS DIVERS**
 
 Ce type d'endroit est une collection de tronçons de rue appartenant à des rues différentes. Pour définir ce type d'endroit :
 
 1. Sélectionnez **Tronçons divers** dans la liste déroulante.
 2. Sélectionnez les tronçons qui composent l'endroit.
-3. Ajoutez un texte de précisions (**ce texte est obligatoire**).
+3. Ajoutez un texte de précisions (ce texte est obligatoire).
 4. Cliquez sur **AJOUTER** pour ajouter les tronçons comme type d'endroit. Dans la carte les tronçons deviennent verts.
 
----
+   OU
+
+   Cliquez sur **EFFACER LA SÉLECTION** pour effacer la sélection de tronçons avant de les ajouter comme type d'endroit.
 
 ## Définir les caractéristiques du projet
 
 Le panneau pour saisir les informations descriptives du projet contient des attributs obligatoires indiqués par un \* et des attributs facultatifs.
 
-![Caractéristiques projet](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FQBsjHtNhIT4M2toxNkSl%2Fclip093.png?alt=media)
+![](https://2073262506-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FpMtw9IOGZx2EEZQlp4AS%2Fuploads%2FQBsjHtNhIT4M2toxNkSl%2Fclip093.png?alt=media&token=d6d774ce-0fa9-4eb6-ae25-6ba3e8f7de20)
 
 **Nom du projet**
 
