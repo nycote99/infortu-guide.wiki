@@ -2,7 +2,7 @@
 
 Info-RTU offre des outils pour travailler avec les projets tout au long de leur cycle de vie :
 
-- [Créer un nouveau projet](travailler-avec-les-projets/creer-un-nouveau-projet.md)
-- [Modifier des projets](travailler-avec-les-projets/modifier-des-projets.md)
-- [Supprimer un projet](travailler-avec-les-projets/supprimer-un-projet.md)
-- [Importer et exporter un ensemble de projets](travailler-avec-les-projets/importer-et-exporter-un-ensemble-de-projets.md)
+- [Créer un nouveau projet](https://github.com/nycote99/infortu-guide/wiki/Creer-un-nouveau-projet)
+- [Modifier des projets](https://github.com/nycote99/infortu-guide/wiki/Modifier-des-projets)
+- [Supprimer un projet](https://github.com/nycote99/infortu-guide/wiki/Supprimer-un-projet)
+- [Importer et exporter un ensemble de projets](https://github.com/nycote99/infortu-guide/wiki/Importer-et-exporter-un-ensemble-de-projets)
